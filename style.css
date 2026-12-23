@@ -1,0 +1,13 @@
+body { margin: 0; background: #f7efde; color: #3d2414; font: 18px/1.6 Baskerville, Georgia, serif; }
+main { max-width: 660px; margin: 0 auto; padding: 48px 22px 60px; }
+.icon { display: block; margin: 0 auto 14px; border-radius: 22px; box-shadow: 0 4px 14px rgba(60, 35, 15, .3); }
+h1 { font: 600 40px/1.15 "Snell Roundhand", Baskerville, Georgia, serif; text-align: center; margin: 0; }
+.sub { text-align: center; font-style: italic; margin: 6px 0 14px; }
+nav { text-align: center; padding-bottom: 18px; border-bottom: 1px solid #d9c6a3; }
+h2 { font-size: 25px; margin: 34px 0 8px; }
+h3 { font-size: 20px; margin: 26px 0 4px; }
+p { margin: 6px 0 12px; }
+ul { padding-left: 20px; margin: 8px 0; }
+li { margin-bottom: 10px; }
+a { color: #8a3b1c; }
+footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid #d9c6a3; text-align: center; font-size: 15px; }
